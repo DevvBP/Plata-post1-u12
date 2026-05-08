@@ -59,7 +59,7 @@ class ArquitecturaTest {
     void estrategiasImplementanInterfaz() {
         ArchRule regla = classes()
                 .that().resideInAPackage("..domain.strategy..")
-                .and().haveSimpleNameNotEqualTo("DescuentoStrategy")
+                .and().areNotInterfaces()
                 .should().implement(
                         com.universidad.patrones.domain.strategy.DescuentoStrategy.class);
 
